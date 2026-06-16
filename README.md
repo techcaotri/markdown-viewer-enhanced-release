@@ -2,7 +2,7 @@
 
 A powerful, feature-rich Markdown viewer with beautiful rendering, interactive diagrams, and professional export. It runs as a standalone desktop application on Linux, macOS, and Windows.
 
-Looking for the full walkthrough? See the **[User Guide](docs/USER_MANUAL.md)**.
+Looking for the full walkthrough? Open the **[User Guide](docs/USER_MANUAL.md)** with **Markdown Preview Enhanced**.
 
 ---
 
