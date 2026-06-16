@@ -1,6 +1,6 @@
-# Markdown Preview Enhanced - Desktop Application User Guide
+# Markdown Viewer Enhanced - Desktop Application User Guide
 
-A comprehensive guide for using the Markdown Preview Enhanced desktop application.
+A comprehensive guide for using the Markdown Viewer Enhanced desktop application.
 
 For Neovim plugin documentation, see the [Neovim Plugin User Guide](NEOVIM_USER_GUIDE.md).
 
@@ -31,7 +31,7 @@ For Neovim plugin documentation, see the [Neovim Plugin User Guide](NEOVIM_USER_
 
 ## Introduction
 
-Markdown Preview Enhanced is a powerful, feature-rich Markdown viewer that provides:
+Markdown Viewer Enhanced is a powerful, feature-rich Markdown viewer that provides:
 
 - **Tabbed Documents (v2.0)**: VS Code-style tabs with drag-to-reorder, pinned/preview tabs, and detach-to-window
 - **Screen-Estate Controls**: Collapsible native menu bar (with hamburger drop-down fallback) and a compact tab density mode
@@ -51,11 +51,11 @@ Markdown Preview Enhanced is a powerful, feature-rich Markdown viewer that provi
 1. Download the `.deb` package from the releases page
 2. Install using:
    ```bash
-   sudo dpkg -i markdown-preview-enhanced_*.deb
+   sudo dpkg -i markdown-viewer-enhanced_*.deb
    ```
 3. Launch from your application menu or run:
    ```bash
-   markdown-preview-enhanced
+   markdown-viewer-enhanced
    ```
 
 ### Linux (AppImage)
@@ -63,11 +63,11 @@ Markdown Preview Enhanced is a powerful, feature-rich Markdown viewer that provi
 1. Download the `.AppImage` file
 2. Make it executable:
    ```bash
-   chmod +x Markdown-Preview-Enhanced-*.AppImage
+   chmod +x Markdown-Viewer-Enhanced-*.AppImage
    ```
 3. Run the application:
    ```bash
-   ./Markdown-Preview-Enhanced-*.AppImage
+   ./Markdown-Viewer-Enhanced-*.AppImage
    ```
 
 ### macOS
@@ -2543,9 +2543,9 @@ Theme preferences are saved automatically. If not persisting:
 
 | Platform | Location |
 |----------|----------|
-| Linux | `~/.config/markdown-preview-enhanced/` |
-| macOS | `~/Library/Application Support/markdown-preview-enhanced/` |
-| Windows | `%APPDATA%\markdown-preview-enhanced\` |
+| Linux | `~/.config/markdown-viewer-enhanced/` |
+| macOS | `~/Library/Application Support/markdown-viewer-enhanced/` |
+| Windows | `%APPDATA%\markdown-viewer-enhanced\` |
 
 ### Stored Preferences
 

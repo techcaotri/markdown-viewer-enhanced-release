@@ -1,8 +1,8 @@
-# Markdown Preview Enhanced
+# Markdown Viewer Enhanced
 
 A powerful, feature-rich Markdown viewer with beautiful rendering, interactive diagrams, and professional export. It runs as a standalone desktop application on Linux, macOS, and Windows.
 
-Looking for the full walkthrough? Open the **[User Guide](docs/USER_MANUAL.md)** with **Markdown Preview Enhanced**.
+Looking for the full walkthrough? Open the **[User Guide](docs/USER_GUIDE.md)** with **Markdown Viewer Enhanced**.
 
 ---
 
@@ -122,8 +122,8 @@ Export print-ready PDFs with heading bookmarks, a table of contents, vector diag
 
 | Platform | Package | Launch |
 |---|---|---|
-| **Linux (Debian/Ubuntu)** | `sudo dpkg -i markdown-preview-enhanced_*.deb` | `markdown-preview-enhanced` |
-| **Linux (AppImage)** | `chmod +x Markdown-Preview-Enhanced-*.AppImage` | `./Markdown-Preview-Enhanced-*.AppImage` |
+| **Linux (Debian/Ubuntu)** | `sudo dpkg -i markdown-viewer-enhanced_*.deb` | `markdown-viewer-enhanced` |
+| **Linux (AppImage)** | `chmod +x Markdown-Viewer-Enhanced-*.AppImage` | `./Markdown-Viewer-Enhanced-*.AppImage` |
 | **macOS** | Open the `.dmg`, drag to Applications | Applications / Spotlight |
 | **Windows** | Run the `.exe` installer | Start Menu |
 
