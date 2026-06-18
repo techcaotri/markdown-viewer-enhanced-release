@@ -157,10 +157,6 @@ See the [full shortcuts reference](docs/USER_MANUAL.md#keyboard-shortcuts-refere
 
 ---
 
-## Documentation
-
-- **[User Guide](docs/USER_MANUAL.md)** — complete feature documentation
-
 ## Resources
 
 - [Mermaid](https://mermaid.js.org/) · [PlantUML](https://plantuml.com/) · [KaTeX](https://katex.org/docs/supported.html)
