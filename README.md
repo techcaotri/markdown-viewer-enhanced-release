@@ -1,6 +1,6 @@
 # Markdown Viewer Enhanced
 
-A powerful, feature-rich Markdown viewer with beautiful rendering, interactive diagrams, and professional export. It runs as a standalone desktop application on Linux, macOS, and Windows.
+A powerful, feature-rich Markdown viewer with beautiful rendering, interactive diagrams, and professional export to PDF and HTML. It runs as a standalone desktop application on Linux, macOS, and Windows.
 
 Looking for the full walkthrough? Open the **[User Guide](docs/USER_GUIDE.md)** with **Markdown Viewer Enhanced**.
 
